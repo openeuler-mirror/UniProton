@@ -20,6 +20,9 @@ set(OBJCOPY_PATH "$ENV{OBJCOPY_PATH}" ) #OBJCOPY_PATH
 set(COMPILE_MODE "$ENV{COMPILE_MODE}" )
 set(CC_TYPE "$ENV{CC_TYPE}" ) 
 set(TOOLCHAIN_DIR "$ENV{HCC_PATH}") #该路径应该是外部传入,指向编译工具路径
+if(CPU_TYPE STREQUAL "aarch64_qemu" AND DEFINED ENV{TOOLCHAIN_PATH})
+    set(TOOLCHAIN_DIR "$ENV{TOOLCHAIN_PATH}/bin")
+endif()
 
 
 # 设置gcc_arm64编译器公共的编译选项
@@ -32,6 +35,9 @@ set(CC_SEC_FLAGS "${CC_SEC_FLAGS} -fno-PIE")
 # 待确认的编译选项，暂时没进行分类，待处理
 set(CC_OTHER_FLAGS "-fno-builtin -fno-dwarf2-cfi-asm -mcmodel=large -fomit-frame-pointer -fzero-initialized-in-bss -fdollars-in-identifiers -ffunction-sections -fdata-sections -fno-aggressive-loop-optimizations -fno-optimize-strlen -fno-schedule-insns -fno-inline-small-functions -fno-inline-functions-called-once -fno-strict-aliasing -finline-limit=20 -mstrict-align -mlittle-endian -nostartfiles -funwind-tables")
 set(CC_DEFINE_FLAGS "")
+if(CPU_TYPE STREQUAL "aarch64_qemu")
+    string(APPEND CC_OTHER_FLAGS " -mcpu=cortex-a53 -mno-outline-atomics -ffreestanding")
+endif()
 
 ##compiler specified in /etc/profile
 set(CMAKE_C_COMPILER "${TOOLCHAIN_DIR}/aarch64-none-elf-gcc" CACHE PATH "arm-gcc C compiler" FORCE)

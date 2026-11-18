@@ -1,0 +1,39 @@
+set(GUEST_SRCS)
+foreach(OBJECT_LIBRARY IN LISTS ALL_OBJECT_LIBRARYS)
+    if(NOT OBJECT_LIBRARY IN_LIST exclude)
+        list(APPEND GUEST_SRCS $<TARGET_OBJECTS:${OBJECT_LIBRARY}>)
+    endif()
+endforeach()
+add_library(AARCH64_QEMU STATIC ${GUEST_SRCS})
+
+set(INSTALL_AARCH64_QEMU_ARMV8_INCLUDE_DIR UniProton/include)
+set(INSTALL_AARCH64_QEMU_ARMV8_ARCHIVE_DIR UniProton/lib/aarch64_qemu)
+set(INSTALL_AARCH64_QEMU_ARMV8_ARCHIVE_CONFIG_DIR UniProton/config)
+set(INSTALL_AARCH64_QEMU_ARMV8_CONFIG_DIR cmake/aarch64_qemu)
+
+include(CMakePackageConfigHelpers)
+configure_package_config_file(
+    "${CMAKE_CURRENT_LIST_DIR}/aarch64_qemu_armv8_config.cmake.in"
+    "${CMAKE_CURRENT_BINARY_DIR}/uniproton-aarch64_qemu-armv8-config.cmake"
+    INSTALL_DESTINATION "${INSTALL_AARCH64_QEMU_ARMV8_CONFIG_DIR}"
+    PATH_VARS INSTALL_AARCH64_QEMU_ARMV8_INCLUDE_DIR INSTALL_AARCH64_QEMU_ARMV8_ARCHIVE_DIR
+        INSTALL_AARCH64_QEMU_ARMV8_ARCHIVE_CONFIG_DIR INSTALL_AARCH64_QEMU_ARMV8_CONFIG_DIR)
+install(EXPORT aarch64_qemu_modules NAMESPACE UniProton::
+    FILE uniproton-aarch64_qemu-armv8-targets.cmake
+    DESTINATION "${INSTALL_AARCH64_QEMU_ARMV8_CONFIG_DIR}")
+install(FILES "${CMAKE_CURRENT_BINARY_DIR}/uniproton-aarch64_qemu-armv8-config.cmake"
+    DESTINATION "${INSTALL_AARCH64_QEMU_ARMV8_CONFIG_DIR}")
+install(TARGETS CortexMXsec_c EXPORT aarch64_qemu_modules ARCHIVE DESTINATION libboundscheck/lib/aarch64_qemu)
+install(TARGETS AARCH64_QEMU EXPORT aarch64_qemu_modules
+    ARCHIVE DESTINATION "${INSTALL_AARCH64_QEMU_ARMV8_ARCHIVE_DIR}")
+install(FILES "${CONFIG_FILE_PATH}/prt_buildef.h"
+    DESTINATION "${INSTALL_AARCH64_QEMU_ARMV8_ARCHIVE_CONFIG_DIR}/aarch64_qemu")
+
+if(NOT LIBCK_INSTALL_FILE_OPTION STREQUAL "SUPER_BUILD")
+    install(DIRECTORY "${PROJECT_SOURCE_DIR}/src/include/uapi/"
+        DESTINATION "${INSTALL_AARCH64_QEMU_ARMV8_INCLUDE_DIR}" FILES_MATCHING PATTERN "*.h")
+    install(FILES "${PROJECT_SOURCE_DIR}/src/config/prt_config.c"
+        "${PROJECT_SOURCE_DIR}/src/config/prt_config_internal.h"
+        "${PROJECT_SOURCE_DIR}/src/config/config/prt_config.h"
+        DESTINATION "${INSTALL_AARCH64_QEMU_ARMV8_ARCHIVE_CONFIG_DIR}")
+endif()
