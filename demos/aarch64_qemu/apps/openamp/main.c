@@ -37,9 +37,11 @@ static int osShellCmdTstReg(int argc, const char **argv)
 static int micaShellInit(void)
 {
     int ret = OsShellInit(0);
+    if (ret != 0) {
+        return ret;
+    }
     ShellCB *shellCB = OsGetShellCB();
-    if (ret != 0 || shellCB == NULL) {
-        PRT_Printf("shell init fail\n");
+    if (shellCB == NULL) {
         return -1;
     }
     (VOID)memset_s(shellCB->shellBuf, SHOW_MAX_LEN, 0, SHOW_MAX_LEN);
@@ -49,7 +51,7 @@ static int micaShellInit(void)
     } else {
         PRT_Printf("[INFO]: reg cmd 'tstreg' failed!\n");
     }
-    return ret;
+    return 0;
 }
 static void micaShellChar(char c)
 {
@@ -64,16 +66,18 @@ void TestTaskEntry(void)
     __asm__ volatile("mrs %0, MPIDR_EL1" : "=r"(mpidr));
     PRT_Printf("BM CurrentEL=%llu MPIDR=0x%llx DTPOOL=0x%llx CPU=%u coreId=%u wire=0x%llx size=0x%x\n",
         el >> 2, mpidr, (U64)BM_POOL_BASE, BM_CPU_ID, PRT_GetCoreID(), (U64)BM_CLIENT_BASE, BM_CLIENT_SIZE);
-#ifdef LOSCFG_SHELL_MICA_INPUT
-    if (micaShellInit()) return;
-#endif
     struct mica_config config={0};
     config.shm_base_addr = BM_CLIENT_BASE;
     config.shm_size = BM_CLIENT_SIZE;
     config.ipc_irq_num = BM_IPC_HWIRQ;
     config.ipc_irq_base = 0;
 #ifdef LOSCFG_SHELL_MICA_INPUT
-    config.sys_ops.shell_cmd_handler=micaShellChar;
+    int shell_ret = micaShellInit();
+    if (shell_ret == 0) {
+        config.sys_ops.shell_cmd_handler = micaShellChar;
+    } else {
+        PRT_Printf("Shell initialization failed (%d); continuing without shell input\n", shell_ret);
+    }
 #endif
 #ifdef OS_OPTION_POWEROFF
     config.sys_ops.system_poweroff=PRT_SysPowerOff;
