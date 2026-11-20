@@ -7,7 +7,7 @@ DEMO=$(cd "$HERE/.." && pwd)
 UNI=$(cd "$DEMO/../.." && pwd)
 BOARD=${DEMO##*/}
 PATCH_DIR="$UNI/demos/aarch64_xen/component"
-export TOOLCHAIN_PATH=${TOOLCHAIN_PATH:-/opt/buildtools/gcc-arm-10.3-2021.07-x86_64-aarch64-none-elf}
+: "${TOOLCHAIN_PATH:?Set TOOLCHAIN_PATH before building libmica dependencies}"
 TC="$HERE/uniproton_arm64_gcc.cmake"
 JOBS=${JOBS:-8}
 CONFIG_DIR="$UNI/build/uniproton_config/config_armv8_$BOARD"

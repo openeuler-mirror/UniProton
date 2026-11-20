@@ -8,7 +8,14 @@ fi
 HERE=$(cd -- "$(dirname -- "$0")" && pwd)
 DEMO=$(cd "$HERE/.." && pwd)
 UNI=$(cd "$DEMO/../.." && pwd)
-export TOOLCHAIN_PATH=${TOOLCHAIN_PATH:-/opt/buildtools/gcc-arm-10.3-2021.07-x86_64-aarch64-none-elf}
+if [[ -z ${TOOLCHAIN_PATH:-} ]]; then
+    if ! compiler=$(type -P aarch64-none-elf-gcc); then
+        echo 'Set TOOLCHAIN_PATH or put aarch64-none-elf-gcc on PATH' >&2
+        exit 1
+    fi
+    TOOLCHAIN_PATH=$(cd -- "$(dirname -- "$compiler")/.." && pwd)
+fi
+export TOOLCHAIN_PATH
 export PATH="$TOOLCHAIN_PATH/bin:$PATH"
 JOBS=${JOBS:-8}
 CONFIG_DIR="$UNI/build/uniproton_config/config_armv8_aarch64_qemu"
