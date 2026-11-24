@@ -11,7 +11,12 @@ static inline int mica_unmask_irq(unsigned irq)
     return PRT_HwiEnable(irq) == OS_OK ? 0 : -EIO;
 }
 
-/* Xen uses event-channel hypercalls; no non-Xen trigger/release is claimed. */
+#ifdef LIBMICA_BAREMETAL_GICV3_SGI
+int mica_trigger_irq(unsigned irq);
+int mica_sync_release_irq(unsigned irq, mica_deadline_t deadline);
+#else
+/* Xen uses event-channel hypercalls. Without the native SGI opt-in, this
+ * adapter does not provide trigger or synchronous release. */
 static inline int mica_trigger_irq(unsigned irq)
 {
     (void)irq;
@@ -24,4 +29,5 @@ static inline int mica_sync_release_irq(unsigned irq, mica_deadline_t deadline)
     (void)deadline;
     return -EOPNOTSUPP;
 }
+#endif
 #endif
