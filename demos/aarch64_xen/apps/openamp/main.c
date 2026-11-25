@@ -123,9 +123,156 @@ U32 OsTestInit(void)
     return OS_OK;
 }
 
+#if (SMP_TESTCASE)
+void Test2TaskEntry()
+{
+    while (1) {
+        printf("task 1. %d\n", OsGetCoreID());
+        PRT_TaskDelay(6000);
+    }
+}
+
+void Test3TaskEntry()
+{
+    while (1) {
+        printf("task 2. %d\n", OsGetCoreID());
+        PRT_TaskDelay(4000);
+    }
+}
+
+U32 TaskTest()
+{
+    U32 ret;
+    U8 ptNo = OS_MEM_DEFAULT_FSC_PT;
+    struct TskInitParam param = {0};
+    TskHandle testTskHandle[2];
+
+    // task 2
+    param.stackAddr = (uintptr_t)PRT_MemAllocAlign(0, ptNo, 0x2000, MEM_ADDR_ALIGN_016);
+    param.taskEntry = (TskEntryFunc)Test2TaskEntry;
+    param.taskPrio = 20;
+    param.name = "Test2Task";
+    param.stackSize = 0x2000;
+
+    ret = PRT_TaskCreate(&testTskHandle[0], &param);
+    if (ret) {
+        return ret;
+    }
+
+    ret = PRT_TaskResume(testTskHandle[0]);
+    if (ret) {
+        return ret;
+    }
+
+    // task 3
+    param.stackAddr = (uintptr_t)PRT_MemAllocAlign(0, ptNo, 0x2000, MEM_ADDR_ALIGN_016);
+    param.taskEntry = (TskEntryFunc)Test3TaskEntry;
+    param.taskPrio = 25;
+    param.name = "Test3Task";
+    param.stackSize = 0x2000;
+
+    ret = PRT_TaskCreate(&testTskHandle[1], &param);
+    if (ret) {
+        return ret;
+    }
+
+    ret = PRT_TaskResume(testTskHandle[1]);
+    if (ret) {
+        return ret;
+    }
+
+    return OS_OK;
+}
+
+void SlaveTaskEntry()
+{
+    printf("slave 1.\n");
+    while (1) {
+        PRT_TaskDelay(5000);
+        printf("slave 1. %d\n", OsGetCoreID());
+    }
+}
+
+void SlaveTaskEntry2()
+{
+    while (1) {
+        printf("slave 2. %d\n", OsGetCoreID());
+        PRT_TaskDelay(3000);
+    }
+}
+
+U32 SlaveTestInit(U32 slaveId)
+{
+    U32 ret;
+    U8 ptNo = OS_MEM_DEFAULT_FSC_PT;
+    struct TskInitParam param = {0};
+    TskHandle testTskHandle[2];
+    // task 1
+    param.stackAddr = (uintptr_t)PRT_MemAllocAlign(0, ptNo, 0x2000, MEM_ADDR_ALIGN_016);
+    param.taskEntry = (TskEntryFunc)SlaveTaskEntry;
+    param.taskPrio = 25;
+    param.name = "SlaveTask";
+    param.stackSize = 0x2000;
+
+    ret = PRT_TaskCreate(&testTskHandle[0], &param);
+    if (ret) {
+        return ret;
+    }
+
+    ret = PRT_TaskCoreBind(testTskHandle[0], 1 << (PRT_GetPrimaryCore() + slaveId));
+    if (ret) {
+        return ret;
+    }
+
+    ret = PRT_TaskResume(testTskHandle[0]);
+    if (ret) {
+        return ret;
+    }
+
+    param.stackAddr = (uintptr_t)PRT_MemAllocAlign(0, ptNo, 0x2000, MEM_ADDR_ALIGN_016);
+    param.taskEntry = (TskEntryFunc)SlaveTaskEntry2;
+    param.taskPrio = 30;
+    param.name = "Test2Task";
+    param.stackSize = 0x2000;
+
+    ret = PRT_TaskCreate(&testTskHandle[1], &param);
+    if (ret) {
+        return ret;
+    }
+
+    ret = PRT_TaskCoreBind(testTskHandle[1], 1 << (PRT_GetPrimaryCore() + slaveId));
+    if (ret) {
+        return ret;
+    }
+
+    ret = PRT_TaskResume(testTskHandle[1]);
+    if (ret) {
+        return ret;
+    }
+
+    return OS_OK;
+}
+#endif
+
 U32 PRT_AppInit(void)
 {
     U32 ret;
+
+#if defined(OS_OPTION_SMP)
+#if (SMP_TESTCASE)
+    ret = TaskTest();
+    if (ret) {
+        return ret;
+    }
+
+    for (U32 slaveId = 1; slaveId < OS_SYS_CORE_RUN_NUM; slaveId++) {
+        ret = SlaveTestInit(slaveId);
+        if (ret) {
+            return ret;
+        }
+    }
+#endif
+#endif
 
     ret = OsTestInit();
     if (ret)

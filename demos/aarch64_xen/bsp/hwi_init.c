@@ -6,6 +6,9 @@
 #include "cpu_config.h"
 #include "hwi_init.h"
 #include "prt_gic_external.h"
+#if defined(OS_OPTION_SMP)
+#include "prt_module_external.h"
+#endif
 
 #if (OS_GIC_VER == 3)
 
@@ -312,6 +315,13 @@ void OsGicInitCpuInterface(void)
     GIC_REG_WRITE(val, GICC_CTLR);
 }
 #endif
+#if (OS_GIC_VER == 3) && defined(OS_OPTION_SMP)
+INIT_SEC_L4_TEXT U32 OsGicInitSecondary(void)
+{
+    return OsSicInitLocal();
+}
+#endif
+
 U32 OsHwiInit(void)
 {
 #if (OS_GIC_VER == 3)
@@ -321,6 +331,10 @@ U32 OsHwiInit(void)
     if (ret != OS_OK) {
         return ret;
     }
+
+#if defined(OS_OPTION_SMP)
+    OsHwiSetSecondaryInitHook(OsGicInitSecondary);
+#endif
 
     if(PRT_GetCoreID() == 0) {
         OsSicInitGlobal();
