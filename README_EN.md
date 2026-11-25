@@ -1,5 +1,5 @@
 # UniProton
-
+English | [简体中文](./README.md)
 
 UniProton is an ultra-low latency, mixed-criticality real-time operating system (RTOS) designed for industrial control, scaling seamlessly from low-power MCUs to high-performance multi-core CPUs.
 
