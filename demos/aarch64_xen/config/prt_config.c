@@ -14,9 +14,14 @@
  */
 #include "prt_config_internal.h"
 #include "prt_hwi.h"
+#include "prt_cpu_external.h"
 #include <mica/platform/xen/provider.h>
 #include <mica/debug.h>
 extern U32 PRT_Printf(const char *format, ...);
+
+#if defined(OS_OPTION_SMP)
+RESET_SEC_DATA U32 g_cfgPrimaryCore = OS_SYS_CORE_PRIMARY;
+#endif
 
 static U32 OsMicaXenInit(void)
 {
@@ -80,6 +85,11 @@ U32 OsSystemReg(void)
 #endif
     sysModInfo.cpuType = OS_CPU_TYPE;
     sysModInfo.sysTimeHook = OS_SYS_TIME_HOOK;
+#if defined(OS_OPTION_SMP)
+    sysModInfo.coreRunNum = OS_SYS_CORE_RUN_NUM;
+    sysModInfo.coreMaxNum = OS_SYS_CORE_MAX_NUM;
+    sysModInfo.corePrimary = OS_SYS_CORE_PRIMARY;
+#endif
 #if defined(OS_OPTION_HWI_MAX_NUM_CONFIG)
     sysModInfo.hwiMaxNum = OS_HWI_MAX_NUM_CONFIG;
 #endif
@@ -220,6 +230,14 @@ U32 OsTskConfigInit(void)
 }
 #endif
 
+#if defined(OS_OPTION_SMP)
+INIT_SEC_L4_TEXT U32 OsSchedRunQueConfigInit(void)
+{
+    OsSchedRunQueInit();
+    return OS_OK;
+}
+#endif
+
 static U32 OsHwiConfigReg(void)
 {
 #if (OS_INCLUDE_GIC_BASE_ADDR_CONFIG == YES)
@@ -241,6 +259,9 @@ struct OsModuleConfigInfo g_moduleConfigTab[] = {
     {OS_MID_HARDDRV, {NULL, PRT_HardDrvInit}},
     {OS_MID_HOOK, {OsHookConfigReg, OsHookConfigInit}},
     {OS_MID_EXC, {NULL, OsExcConfigInit}},
+#if defined(OS_OPTION_SMP)
+    {OS_MID_SCHED, {NULL, OsSchedRunQueConfigInit}},
+#endif
 #if (OS_INCLUDE_TASK == YES)
     {OS_MID_TSK, {OsTskConfigReg, OsTskConfigInit}},
 #endif
@@ -327,9 +348,63 @@ U32 OsStart(void)
     return ret;
 }
 
+#if defined(OS_OPTION_SMP)
+INIT_SEC_L4_TEXT U32 OsSlaveSchedTriggerOtherCoreInit(void)
+{
+    return PRT_HwiEnable(OS_SMP_SCHED_TRIGGER_OTHER_CORE_SGI);
+}
+
+INIT_SEC_L4_TEXT U32 OsSlaveTskRecycleIPCInit(void)
+{
+    return PRT_HwiEnable(OS_SMP_MC_CORE_IPC_SGI);
+}
+
+INIT_SEC_L4_TEXT U32 OsSmpPreInit(void)
+{
+    U32 ret;
+    if (OsGetCoreID() != OS_SYS_CORE_PRIMARY) {
+        ret = OsModuleInit();
+        if (ret != OS_OK) {
+            return ret;
+        }
+
+        ret = OsSlaveSchedTriggerOtherCoreInit();
+        if (ret != OS_OK) {
+            return ret;
+        }
+
+        ret = OsSlaveTskRecycleIPCInit();
+        if (ret != OS_OK) {
+            return ret;
+        }
+
+        ret = OsCoreTimerSecondaryInit();
+        if (ret != OS_OK) {
+            return ret;
+        }
+
+        ret = OsStart();
+        if (ret != OS_OK) {
+            return ret;
+        }
+
+        /* Execution should not reach this point */
+        return OS_FAIL;
+    }
+    return OS_OK;
+}
+#endif
+
 S32 OsConfigStart(void)
 {
     U32 ret;
+
+#if defined(OS_OPTION_SMP)
+    ret = OsSmpPreInit();
+    if (ret != OS_OK) {
+        return (S32)ret;
+    }
+#endif
 
     OsHwInit();
 

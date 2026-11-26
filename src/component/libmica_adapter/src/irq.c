@@ -1,7 +1,8 @@
 /* SPDX-License-Identifier: MulanPSL-2.0 */
 #include <mica/platform/system/uniproton/irq.h>
 
-#ifdef OS_OPTION_SMP
+/* Only Xen's event upcall reaches one vCPU; native bridges remain UP-only. */
+#if defined(OS_OPTION_SMP) && !defined(OS_OPTION_XEN)
 #error "libmica domain IRQ bridge is UP-only"
 #endif
 

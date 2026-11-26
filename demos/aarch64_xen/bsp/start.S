@@ -2,6 +2,7 @@
 
     .global   OsResetVector
     .global   mmu_init
+    .global   OsArmSmccSmc
     
     .type     mmu_init, function
     .type     start, function
@@ -114,3 +115,8 @@ OsEnterReset:
     
     .section .text, "ax"
     .balign 4
+
+/* Xen exposes guest PSCI through HVC. */
+OsArmSmccSmc:
+    hvc    #0x0
+    ret

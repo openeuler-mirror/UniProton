@@ -29,6 +29,12 @@ extern "C" {
 #define OS_SYS_CLOCK                                    50000000ULL
 /* 用户注册的获取系统时间的函数*/
 #define OS_SYS_TIME_HOOK                                NULL
+/* 实时系统实际运行的核数，单位：个 */
+#define OS_SYS_CORE_RUN_NUM                             1
+/* 最大可支持的核数，单位：个 */
+#define OS_SYS_CORE_MAX_NUM                             4
+/* 主核ID */
+#define OS_SYS_CORE_PRIMARY                             0
 
 /* ***************************** 中断模块配置 ************************** */
 /* 硬中断最大支持个数 */
@@ -50,7 +56,7 @@ extern "C" {
 /* 任务模块裁剪开关 */
 #define OS_INCLUDE_TASK                                 YES
 /* 最大支持的任务数,最大共支持254个 */
-#define OS_TSK_MAX_SUPPORT_NUM                          8
+#define OS_TSK_MAX_SUPPORT_NUM                          16
 /* 缺省的任务栈大小 */
 #define OS_TSK_DEFAULT_STACK_SIZE                       0x1000
 /* IDLE任务栈的大小 */

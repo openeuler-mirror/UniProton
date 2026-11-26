@@ -12,7 +12,7 @@ bash ./build_openamp.sh
 
 build() {
     local APP=$1
-    if [[ $APP != aarch64_xen ]]; then
+    if [[ $APP != aarch64_xen && $APP != UniProton_SMP_test ]]; then
         printf 'Unknown app: %s\n' "$APP" >&2
         return 1
     fi

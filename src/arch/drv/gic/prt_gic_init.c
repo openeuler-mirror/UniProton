@@ -197,10 +197,15 @@ OS_SEC_TEXT void OsGicTrigIntToCores(U32 intId, U32 targetList)
                 iccSgirEl1.bits.rs         = OS_GET_8BIT_HIGH_4BIT((U32)aff0);
                 targetList &= ~(1U << coreId);
             } else {
+#if defined(OS_OPTION_XEN)
+                /* Xen guests can only SGI their own vCPUs, and Xen drops SGIs to offline ones. */
+                continue;
+#else
                 iccSgirEl1.bits.targetlist = targetMask;
                 iccSgirEl1.bits.aff1       = coreId;
                 iccSgirEl1.bits.aff2       = g_gicCoreMap[THIS_CORE()].bits.aff2;
                 iccSgirEl1.bits.aff3       = g_gicCoreMap[THIS_CORE()].bits.aff3;
+#endif
             }
 #else
             iccSgirEl1.bits.targetlist = targetMask;
