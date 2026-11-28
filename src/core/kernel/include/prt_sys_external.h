@@ -22,9 +22,11 @@
 #include "prt_asm_cpu_external.h"
 #include "prt_cpu_external.h"
 
-#if !defined(OS_OPTION_SMP)
+#if !defined(OS_OPTION_SMP) && !defined(OS_OPTION_RUNTIME_COREID)
 #define OS_VAR_ARRAY_NUM 1
 #else
+/* SMP, 或开启OS_OPTION_RUNTIME_COREID的非SMP(物理核号运行时才确定, 镜像可从
+ * 多核中任意一核启动): 数组按OS_MAX_CORE_NUM定长, 运行时核号索引不越界 */
 #define OS_VAR_ARRAY_NUM OS_MAX_CORE_NUM
 #endif
 
@@ -34,6 +36,9 @@
 
 #if defined(OS_OPTION_SMP)
 #define THIS_CORE() (OsGetHwThreadId())
+#elif defined(OS_OPTION_RUNTIME_COREID)
+/* 非SMP运行时核号: 从MPIDR读物理核号, 镜像可从任意核启动, 不依赖OS_THIS_CORE编译期常量 */
+#define THIS_CORE() (OsGetCoreID())
 #else
 #define THIS_CORE() OS_THIS_CORE
 #endif
