@@ -1,4 +1,5 @@
 # UniProton 介绍
+简体中文 | [English](./README_EN.md)
 
 UniProton 是一款实时操作系统，具备极致的低时延和灵活的混合关键性部署特性，可以适用于工业控制场景，既支持微控制器 MCU，也支持算力强的多核 CPU。
 

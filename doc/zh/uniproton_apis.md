@@ -6007,206 +6007,206 @@ errno：
 
 |       接口名         |       描述        |       输入参数        |       适配情况        |
 |       :---:         |       :-----:    |       :-----:     |       :-----:       |
-|  [acos](#acos)  | 计算参数x的反余弦值，参数x的取值范围[-1, +1]，返回类型double | double类型的浮点数x |  支持  |
-|  [acosf](#acosf)  | 计算参数x的反余弦值，参数x的取值范围[-1, +1]，返回类型float | float类型的浮点数x |  支持  |
-|  [acosl](#acosl)  | 计算参数x的反余弦值，参数x的取值范围[-1, +1]，返回类型long double | long double类型的浮点数x |  支持  |
-|  [acosh](#acosh)  | 计算参数x的反双曲余弦值，返回类型double | double类型的浮点数x |  支持  |
-|  [acoshf](#acoshf)  | 计算参数x的反双曲余弦值，返回类型float | float类型的浮点数x |  支持  |
-|  [acoshl](#acoshl)  | 计算参数x的反双曲余弦值，返回类型long double | long double类型的浮点数x |  支持  |
-|  [asin](#asin)  |  计算参数x的反正弦值，参数x的取值范围为[-1, +1] |  duoble类型的浮点数x  |  支持  |
-|  [asinf](#asinf)  |  计算参数x的反正弦值，参数x的取值范围为[-1, +1] |  float类型的浮点数x  |  支持  |
-|  [asinl](#asinl)  |  计算参数x的反正弦值，参数x的取值范围为[-1, +1] |  long double类型的浮点数x  |  支持  |
-|  [asinh](#asinh)  |  计算参数x的反双曲正弦值，返回类型double |  double类型的浮点数x  |  支持  |
-|  [asinhf](#asinhf)  |  计算参数x的反双曲正弦值，返回类型float |  float类型的浮点数x  |  支持  |
-|  [asinhl](#asinhl)  |  计算参数x的反双曲正弦值，返回类型long double |  long double类型的浮点数x  |  支持  |
-|  [atan](#atan)  | 计算参数x的反正切值，返回类型double |  double类型的浮点数x  |  支持  |
-|  [atanf](#atanf)  |  计算参数x的反正切值，返回类型float | float类型的浮点数x  |  支持  |
-|  [atanl](#atanl)  |  计算参数x的反正切值，返回类型long double | long double类型的浮点数x  |  支持  |
-|  [atan2](#atan2)  |  计算参数y除以x的反正切值，使用两个参数的符号确定返回值的象限 | double类型的浮点数y<br>double类型的浮点数x  |  支持  |
-|  [atan2f](#atan2f)  | 计算参数y除以x的反正切值，使用两个参数的符号确定返回值的象限 | float类型的浮点数y<br>float类型的浮点数x  |  支持  |
-|  [atan2l](#atan2l)  | 计算参数y除以x的反正切值，使用两个参数的符号确定返回值的象限 | long double类型的浮点数y<br>long double类型的浮点数x  |  支持  |
-|  [atanh](#atanh)  |  计算参数x的反双曲正切值，返回类型double | double类型的浮点数x  |  支持  |
-|  [atanhf](#atanhf)  | 计算参数x的反双曲正切值，返回类型float | float类型的浮点数x  |  支持  |
-|  [atanhl](#atanhl)  |  计算参数x的反双曲正切值，返回类型long double | long double类型的浮点数x  |  支持  |
-|  [cbrt](#cbrt)  |  计算参数x的立方根，返回类型double | double类型的浮点数x  |  支持  |
-|  [cbrtf](#cbrtf)  |  计算参数x的立方根，返回类型float | float类型的浮点数x  |  支持  |
-|  [cbrtl](#cbrtl)  |  计算参数x的立方根，返回类型long double | long double类型的浮点数x  |  支持  |
-|  [ceil](#ceil)  |  计算不小于参数x的最小整数值，返回类型double  | duoble类型的浮点数x  |  支持  |
-|  [ceilf](#ceilf)  | 计算不小于参数x的最小整数值，返回类型float  | float类型的浮点数x  |  支持  |
-|  [ceill](#ceill)  |  计算不小于参数x的最小整数值，返回类型long double  | long duoble类型的浮点数x  |  支持  |
-|  [copysign](#copysign)  |  生成一个值，该值具有参数x的大小和参数y的符号  | duoble类型的浮点数x<br>double类型的浮点数y  |  支持  |
-|  [copysignf](#copysignf)  |  生成一个值，该值具有参数x的大小和参数y的符号  | float类型的浮点数x<br>float类型的浮点数y  |  支持  |
-|  [copysignl](#copysignl)  |  生成一个值，该值具有参数x的大小和参数y的符号  | long duoble类型的浮点数x<br>long double类型的浮点数y  |  支持  |
-|  [cos](#cos)  |  计算参数x的余弦值，参数应为弧度值，返回类型double | duoble类型的浮点数x  |  支持  |
-|  [cosf](#cosf)  | 计算参数x的余弦值，参数应为弧度值，返回类型float | float类型的浮点数x  |  支持  |
-|  [cosl](#cosl)  | 计算参数x的余弦值，参数应为弧度值，返回类型long double | long double类型的浮点数x  |  支持  |
-|  [cosh](#cosh)  |  计算参数x的双曲余弦值，返回类型double | double类型的浮点数x  |  支持  |
-|  [coshf](#coshf)  | 计算参数x的双曲余弦值，返回类型float | float类型的浮点数x  |  支持  |
-|  [coshl](#coshl)  | 计算参数x的双曲余弦值，返回类型long double | long double类型的浮点数x  |  支持  |
-|  [erf](#erf)  | 计算参数x的高斯误差函数的值 | double类型的浮点数x  |  支持  |
-|  [erff](#erff)  | 计算参数x的高斯误差函数的值 | float类型的浮点数x  |  支持  |
-|  [erfl](#erfl)  | 计算参数x的高斯误差函数的值 | long double类型的浮点数x  |  支持  |
-|  [erfc](#erfc)  | 计算参数x的高斯误差函数的值 | double类型的浮点数x  |  支持  |
-|  [erfcf](#erfcf)  | 计算参数x的互补误差函数的值 | float类型的浮点数x  |  支持  |
-|  [erfcl](#erfcl)  | 计算参数x的互补误差函数的值 | long double类型的浮点数x  |  支持  |
-|  [exp](#exp)  |  以e为基数的指数，即$e^x$的值，返回类型double  | double类型的浮点数x  |  支持  |
-|  [expf](#expf)  |  以e为基数的指数，即$e^x$的值，返回类型float  | float类型的浮点数x  |  支持  |
-|  [expl](#expl)  |  以e为基数的指数，即$e^x$的值，返回类型long double  | long double类型的浮点数x  |  支持  |
-|  [exp10](#exp10)  | 以10为基数的指数，即$10^x$的值，返回类型double | double类型的浮点数x  |  支持  |
-|  [exp10f](#exp10f)  | 以10为基数的指数，即$10^x$的值，返回类型float | float类型的浮点数x  |  支持  |
-|  [exp10l](#exp10l)  |  以10为基数的指数，即$10^x$的值，返回类型long double | long double类型的浮点数x  |  支持  |
-|  [exp2](#exp2)  |  以2为基数的指数函数，返回类型double  | double类型的浮点数x  |  支持  |
-|  [exp2f](#exp2f)  |  以2为基数的指数函数，返回类型float  | float类型的浮点数x  |  支持  |
-|  [exp2l](#exp2l)  |  以2为基数的指数函数，返回类型long double  | long double类型的浮点数x  |  支持  |
-|  [expm1](#expm1)  | 计算$e^x - 1$的值。如果参数x是个小值，expm1(x)函数的值比表达式$e^x - 1$更准确 | double类型的浮点数x |  支持  |
-|  [expm1f](#expm1f)  | 计算$e^x - 1$的值。如果参数x是个小值，expm1(x)函数的值比表达式$e^x - 1$更准确 | float类型的浮点数x |  支持  |
-|  [expm1l](#expm1l)  | 计算$e^x - 1$的值。如果参数x是个小值，expm1(x)函数的值比表达式$e^x - 1$更准确 | long double类型的浮点数x |  支持  |
-|  [fabs](#fabs)  |  计算参数x的绝对值，返回类型double  |  double类型的浮点数x  |  支持  |
-|  [fabsf](#fabsf)  |  计算参数x的绝对值，返回类型float  |  float类型的浮点数x  |  支持  |
-|  [fabsl](#fabsl)  |  计算参数x的绝对值，返回类型long double  | long double类型的浮点数x  |  支持  |
-|  [fdim](#fdim)  |  计算参数x和参数y之间的正差值  | double类型的浮点数x<br>double类型的浮点数y |  支持  |
-|  [fdimf](#fdimf)  |  计算参数x和参数y之间的正差值  | float类型的浮点数x<br>float类型的浮点数y |  支持  |
-|  [fdiml](#fdiml)  |  计算参数x和参数y之间的正差值  | long double类型的浮点数x<br>long double类型的浮点数y |  支持  |
-|  [finite](#finite)  |  如果参数x既不是无限值也不是NaN，则返回一个非零值，否则返回0  | double类型的浮点数x |  支持  |
-|  [finitef](#finitef)  |  如果参数x既不是无限值也不是NaN，则返回一个非零值，否则返回0  | float类型的浮点数x|  支持  |
-|  [floor](#floor)  |  计算不大于参数x到最大整数值，返回类型double  | double类型的浮点数x  |  支持  |
-|  [floorf](#floorf)  |  计算不大于参数x到最大整数值，返回类型float  | float类型的浮点数x  |  支持  |
-|  [floorl](#floorl)  |  计算不大于参数x到最大整数值，返回类型long double  | long double类型的浮点数x  |  支持  |
-|  [fma](#fma)  | 计算表达式$(x * y) + z$的值，返回double类型 | double类型的浮点数x<br>double类型的浮点数y<br>double类型的浮点数z  |  支持  |
-|  [fmaf](#fmaf)  | 计算表达式$(x * y) + z$的值，返回float类型 | float类型的浮点数x<br>float类型的浮点数y<br>float类型的浮点数z  |  支持  |
-|  [fmal](#fmal)  | 计算表达式$(x * y) + z$的值，返回long double类型 | long double类型的浮点数x<br>long double类型的浮点数y<br>long double类型的浮点数z |  支持  |
-|  [fmax](#fmax)  | 确定其参数的最大数值。如果一个参数是非数值(NaN)，另一个参数是数值，fmax函数将选择数值 | double类型的浮点数x<br>double类型的浮点数y |  支持  |
-|  [fmaxf](#fmaxf)  | 确定其参数的最大数值。如果一个参数是非数值(NaN)，另一个参数是数值，fmax函数将选择数值 | float类型的浮点数x<br>float类型的浮点数y |  支持  |
-|  [fmaxl](#fmaxl)  | 确定其参数的最大数值。如果一个参数是非数值(NaN)，另一个参数是数值，fmax函数将选择数值 | long double类型的浮点数x<br>long double类型的浮点数y |  支持  |
-|  [fmin](#fmin)  | 返回其参数的最小数值。非数值NaN参数视为缺失数据。如果一个参数是非数值，另一个参数是数值，fmin函数将选择数值 | double类型的浮点数x<br>double类型的浮点数y |  支持  |
-|  [fminf](#fminf)  | 返回其参数的最小数值。非数值NaN参数视为缺失数据。如果一个参数是非数值，另一个参数是数值，fmin函数将选择数值 | float类型的浮点数x<br>float类型的浮点数y |  支持  |
-|  [fminl](#fminl)  | 返回其参数的最小数值。非数值NaN参数视为缺失数据。如果一个参数是非数值，另一个参数是数值，fmin函数将选择数值 | long double类型的浮点数x<br>long double类型的浮点数y |  支持  |
-|  [fmod](#fmod)  |  计算表达式x/y的浮点余数，返回double类型 |  double类型的浮点数x<br>double类型的浮点数y |  支持  |
-|  [fmodf](#fmodf)  | 计算表达式x/y的浮点余数，返回float类型 |  float类型的浮点数x<br>float类型的浮点数y |  支持  |
-|  [fmodl](#fmodl)  | 计算表达式x/y的浮点余数，返回long double类型 | long double类型的浮点数x<br>long double类型的浮点数y |  支持  |
-|  [frexp](#frexp)  | 将浮点数分解为规格化小数和2的整数幂，并将整数存入参数exp指向的对象中 | double类型的浮点数x<br>int *类型的浮点数y |  支持  |
-|  [frexpf](#frexpf)  | 将浮点数分解为规格化小数和2的整数幂，并将整数存入参数exp指向的对象中 | float类型的浮点数x<br>int *类型的浮点数y |  支持  |
-|  [frexpl](#frexpl)  | 将浮点数分解为规格化小数和2的整数幂，并将整数存入参数exp指向的对象中 | long double类型的浮点数x<br>int *类型的浮点数y |  支持  |
-|  [hypot](#hypot)  | 计算表达式$(x^2 + y^2)^{1/2}$的值 | double类型的浮点数x<br>double类型的浮点数y |  支持  |
-|  [hypotf](#hypotf)  | 计算表达式$(x^2 + y^2)^{1/2}$的值 | float类型的浮点数x<br>float类型的浮点数y |  支持  |
-|  [hypotl](#hypotl)  | 计算表达式$(x^2 + y^2)^{1/2}$的值 | long double类型的浮点数x<br>long double类型的浮点数y |  支持  |
-|  [ilogb](#ilogb)  |  以FLT_RADIX作为对数的底数，返回double类型x的对数的整数部分  |  double类型的浮点数x  |  支持  |
-|  [ilogbf](#ilogbf)  |  以FLT_RADIX作为对数的底数，返回float类型x的对数的整数部分   |  float类型的浮点数x  |  支持  |
-|  [ilogbl](#ilogbl)  |  以FLT_RADIX作为对数的底数，返回long double类型x的对数的整数部分   |  long double类型的浮点数x  |  支持  |
-|  [j0](#j0)  | 计算参数x的第一类0阶贝塞尔函数 | double类型浮点数x |  支持  |
-|  [j0f](#j0f)  | 计算参数x的第一类0阶贝塞尔函数 | float类型浮点数x |  支持  |
-|  [j1](#j1)  | 计算参数x的第一类1阶贝塞尔函数 | double类型浮点数x |  支持  |
-|  [j1f](#j1f)  | 计算参数x的第一类1阶贝塞尔函数 | float类型浮点数x |  支持  |
-|  [jn](#jn)  | 计算参数x的第一类n阶贝塞尔函数 | int类型阶数<br>double类型浮点数x |  支持  |
-|  [jnf](#jnf)  | 计算参数x的第一类n阶贝塞尔函数 | int类型阶数<br>float类型浮点数x |  支持  |
-|  [ldexp](#ldexp)  | 计算参数x与2的exp次幂的乘积，即返回$x * 2^{exp}$的double类型值。 | double类型的浮点数x<br>int类型的指数exp |  支持  |
-|  [ldexpf](#ldexpf)  | 计算参数x与2的exp次幂的乘积，即返回$x * 2^{exp}$的float类型值。 | float类型的浮点数x<br>int类型的指数exp |  支持  |
-|  [ldexpl](#ldexpl)  | 计算参数x与2的exp次幂的乘积，即返回$x * 2^{exp}$的long double类型值。 | long double类型的浮点数x<br>int类型的指数exp |  支持  |
-|  [lgamma](#lgamma)  |  计算参数x伽玛绝对值的自然对数，返回double类型  |  double类型的浮点数x  |  支持  |
-|  [lgammaf](#lgammaf)  |  计算参数x伽玛绝对值的自然对数，返回float类型  |  float类型的浮点数x  |  支持  |
-|  [lgammal](#lgammal)  |  计算参数x伽玛绝对值的自然对数，返回long double类型  | long double类型的浮点数x  |  支持  |
-|  [lgamma_r](#lgamma_r)  |  计算参数x伽玛绝对值的自然对数，与lgamma不同在于是线程安全的  | double类型的浮点数x<br>int *类型符号参数  |  支持  |
-|  [lgamma_r](#lgamma_r)  |  计算参数x伽玛绝对值的自然对数，与lgamma不同在于是线程安全的  | float类型的浮点数x<br>int *类型符号参数 |  支持  |
-|  [llrint](#llrint)  | 根据当前舍入模式，将参数舍入为long long int类型的最接近整数值  | double类型的浮点数x   |  支持  |
-|  [llrintf](#llrintf)  | 根据当前舍入模式，将参数舍入为long long int类型的最接近整数值  | float类型的浮点数x   |  支持  |
-|  [llrintl](#llrintl)  | 根据当前舍入模式，将参数舍入为long long int类型的最接近整数值  | long double类型的浮点数x   |  支持  |
-|  [llround](#llround)  |  将double类型x舍入为浮点形式表示的long long int型最近整数值。如果x位于两个整数中心，将向远离0的方向舍入。 | double类型的浮点数x   |  支持  |
-|  [llroundf](#llroundf)  |  将float类型x舍入为浮点形式表示的long long int型最近整数值。如果x位于两个整数中心，将向远离0的方向舍入。 | float类型的浮点数x   |  支持  |
-|  [llroundl](#llroundl)  |  将long double类型x舍入为浮点形式表示的long long int型最近整数值。如果x位于两个整数中心，将向远离0的方向舍入。 | long double类型的浮点数x   |  支持  |
-|  [log](#log)  |  double类型x的自然对数函数  |  double类型的浮点数x  |  支持  |
-|  [logf](#logf)  |  float类型x的自然对数函数  |  float类型的浮点数x  |  支持  |
-|  [logl](#logl)  |  long double类型x的自然对数函数  |  long double类型的浮点数x  |  支持  |
-|  [log10](#log10)  | double类型x以10为底数的对数函数 |  double类型的浮点数x  |  支持  |
-|  [log10f](#log10f)  | float类型x以10为底数的对数函数 |  float类型的浮点数x  |  支持  |
-|  [log10l](#log10l)  | long double类型x以10为底数的对数函数 |  long double类型的浮点数x  |  支持  |
-|  [log1p](#log1p)  | 以e为底数的对数函数，计算$log_e(1 + x)$的值。如果参数x是个小值，表达式log1p(x)比表达式log(1 + x)更准确 | double类型的浮点数x  |  支持  |
-|  [log1pf](#log1pf)  | 以e为底数的对数函数，计算$log_e(1 + x)$的值。如果参数x是个小值，表达式log1p(x)比表达式log(1 + x)更准确 | float类型的浮点数x  |  支持  |
-|  [log1pl](#log1pl)  | 以e为底数的对数函数，计算$log_e(1 + x)$的值。如果参数x是个小值，表达式log1p(x)比表达式log(1 + x)更准确 | long double类型的浮点数x  |  支持  |
-|  [log2](#log2)  |  double类型x以2为底数的对数函数 |  double类型的浮点数x  |  支持  |
-|  [log2f](#log2f)  |  float类型x以2为底数的对数函数 |  flaot类型的浮点数x  |  支持  |
-|  [log2l](#log2l)  |  long double类型x以2为底数的对数函数 |  long double类型的浮点数x  |  支持  |
-|  [logb](#logb)  |  double类型x以FLT_RADIX为的底数到对数函数  | double类型的浮点数x   |  支持  |
-|  [logbf](#logbf)  |  float类型x以FLT_RADIX为的底数到对数函数  | float类型的浮点数x   |  支持  |
-|  [logbl](#logbl)  |  double类型x以FLT_RADIX为的底数到对数函数  | double类型的浮点数x   |  支持  |
-|  [lrint](#lrint)  |  根据当前舍入模式，将参数舍入为long int类型的最接近整数值 | double类型的浮点数x   |  支持  |
-|  [lrintf](#lrintf)  |  根据当前舍入模式，将参数舍入为long int类型的最接近整数值 | float类型的浮点数x   |  支持  |
-|  [lrintl](#lrintl)  |  根据当前舍入模式，将参数舍入为long int类型的最接近整数值 | long double类型的浮点数x   |  支持  |
-|  [lround](#lround)  |  将double类型x舍入为浮点形式表示的long int型最近整数值。如果x位于两个整数中心，将向远离0的方向舍入。 | double类型的浮点数x   |  支持  |
-|  [lroundf](#lroundf)  |  将float类型x舍入为浮点形式表示的long int型最近整数值。如果x位于两个整数中心，将向远离0的方向舍入。 | float类型的浮点数x   |  支持  |
-|  [lroundl](#lroundl)  |  将long double类型x舍入为浮点形式表示的long int型最近整数值。如果x位于两个整数中心，将向远离0的方向舍入。 | long double类型的浮点数x   |  支持  |
-|  [modf](#modf) | 将double类型的参数value分成整数部分和小数部分，两部分与参数value具有相同的类型和符号。整数部分以浮点形式存入参数iptr指向的对象中 | double类型的浮点数value<br>double *类型的指数iptr |  支持  |
-|  [modff](#modff)  | 将float类型的参数value分成整数部分和小数部分，两部分与参数value具有相同的类型和符号。整数部分以浮点形式存入参数iptr指向的对象中 | float类型的浮点数value<br>float *类型的指数iptr |  支持  |
-|  [modfl](#modfl)  | 将long double类型的参数value分成整数部分和小数部分，两部分与参数value具有相同的类型和符号。整数部分以浮点形式存入参数iptr指向的对象中 | long double类型的浮点数value<br>long double *类型的指数iptr |  支持  |
-|  [nan](#nan)  | 返回一个double类型的非数值NaN，内容由参数tagp确定 | const char*类型tagp |  支持  |
-|  [nanf](#nanf)  | 返回一个float类型的非数值NaN，内容由参数tagp确定 | const char*类型tagp |  支持  |
-|  [nanl](#nanl)  | 返回一个long double类型的非数值NaN，内容由参数tagp确定 | const char*类型tagp |  支持  |
-|  [nearbyint](#nearbyint)  | 根据当前舍入模式，将double型参数x舍入为浮点格式的double型整数值 | double类型x |  支持  |
-|  [nearbyintf](#nearbyintf)  | 根据当前舍入模式，将float型参数x舍入为浮点格式的float型整数值 | float类型x |  支持  |
-|  [nearbyintl](#nearbyintl)  | 根据当前舍入模式，将long double型参数x舍入为浮点格式的double型整数值 | long double类型x |  支持  |
-|  [nextafter](#nextafter)  | 返回double类型参数x沿参数y方向的下一个可表示值 | double类型x<br>double类型y |  支持  |
-|  [nextafterf](#nextafterf)  | 返回double类型参数x沿参数y方向的下一个可表示值 | float类型x<br>flaot类型y |  支持  |
-|  [nextafterl](#nextafterl)  | 返回double类型参数x沿参数y方向的下一个可表示值 | long double类型x<br>long double类型y |  支持  |
-|  [nexttoward](#nexttoward)  | 返回double类型参数x沿参数y方向的下一个可表示值，等价于nextafter，区别在于参数y为long double | double类型浮点数x<br>long double类型浮点数y |  支持  |
-|  [nexttowardf](#nexttowardf)  | 返回double类型参数x沿参数y方向的下一个可表示值，等价于nextafter，区别在于参数y为long double | float类型浮点数x<br>long double类型浮点数y |  支持  |
-|  [nexttowardl](#nexttowardl)  | 返回double类型参数x沿参数y方向的下一个可表示值，等价于nextafter，区别在于参数y为long double | long double类型浮点数x<br>long double类型浮点数y |  支持  |
-|  [pow](#pow)  | 计算表达式$x^y$的值 | double类型浮点数x<br>double类型浮点数y |  支持  |
-|  [powf](#powf)  | 计算表达式$x^y$的值 | float类型浮点数x<br>float类型浮点数y |  支持  |
-|  [powl](#powl)  | 计算表达式$x^y$的值 | long double类型浮点数x<br>long double类型浮点数y |  支持  |
-|  [pow10](#pow10)  | 计算表达式$10^x$的值 | double类型浮点数x |  支持  |
-|  [pow10f](#pow10f)  | 计算表达式$10^x$的值 | float类型浮点数x|  支持  |
-|  [pow10l](#pow10l)  | 计算表达式$10^x$的值 | long double类型浮点数x |  支持  |
-|  [remainder](#remainder)  | 计算参数x除以y的余数，等同于drem | double类型浮点数x<br>double类型浮点数y |  支持  |
-|  [remainderf](#remainderf)  | 计算参数x除以y的余数，等同于dremf | float类型浮点数x<br>float类型浮点数y |  支持  |
-|  [remainderl](#remainderl)  | 计算参数x除以y的余数 | long double类型浮点数x<br>long double类型浮点数y |  支持  |
-|  [remquo](#remquo)  | 计算参数x和参数y的浮点余数，并将商保存在传递的参数指针quo中 | double类型浮点数x<br>double类型浮点数y<br>int *类型商que |  支持  |
-|  [remquof](#remquof)  | 计算参数x和参数y的浮点余数，并将商保存在传递的参数指针quo中 | float类型浮点数x<br>float类型浮点数y<br>int *类型商que |  支持  |
-|  [remquol](#remquol)  | 计算参数x和参数y的浮点余数，并将商保存在传递的参数指针quo中 | long double类型浮点数x<br>long double类型浮点数y<br>int *类型商que |  支持  |
-|  [rint](#rint)  | 根据当前舍入模式，将参数x舍入为浮点个数的整数值 | double类型的浮点数x |  支持  |
-|  [rintf](#rintf)  | 根据当前舍入模式，将参数x舍入为浮点个数的整数值 | float类型的浮点数x |  支持  |
-|  [rintl](#rintl)  | 根据当前舍入模式，将参数x舍入为浮点个数的整数值 | long double类型的浮点数x |  支持  |
-|  [round](#round)  |  将double类型x舍入为浮点形式表示的double型最近整数值。如果x位于两个整数中心，将向远离0的方向舍入。 | double类型的浮点数x   |  支持  |
-|  [roundf](#roundf)  |  将float类型x舍入为浮点形式表示的float型最近整数值。如果x位于两个整数中心，将向远离0的方向舍入。 | float类型的浮点数x   |  支持  |
-|  [roundl](#roundl)  |  将long double类型x舍入为浮点形式表示的long double型最近整数值。如果x位于两个整数中心，将向远离0的方向舍入。 | long double类型的浮点数x   |  支持  |
-|  [scalb](#scalb)  |  计算$x * FLT\_RADIX^{exp}$的double类型值 | double类型的浮点数x<br>double类型的指数exp  |  支持  |
-|  [scalbf](#scalbf)  | 计算$x * FLT\_RADIX^{exp}$的float类型值 | float类型的浮点数x<br>float类型的指数exp  |  支持  |
-|  [scalbln](#scalbln)  | 计算$x * FLT\_RADIX^{exp}$的double类型值 | double类型的浮点数x<br>long类型的指数exp |  支持  |
-|  [scalblnf](#scalblnf)  | 计算$x * FLT\_RADIX^{exp}$的float类型值 | float类型的浮点数x<br>long类型的指数exp |  支持  |
-|  [scalblnl](#scalblnl)  | 计算$x * FLT\_RADIX^{exp}$的long double类型值 | long double类型的浮点数x<br>long类型的指数exp |  支持  |
-|  [scalbn](#scalbn)  | 计算$x * FLT\_RADIX^{exp}$的double类型值 | double类型的浮点数x<br>int类型的指数exp |  支持  |
-|  [scalbnf](#scalbnf)  | 计算$x * FLT\_RADIX^{exp}$的float类型值 | float类型的浮点数x<br>int类型的指数exp |  支持  |
-|  [scalbnl](#scalbnl)  | 计算$x * FLT\_RADIX^{exp}$的long double类型值 | long double类型的浮点数x<br>int类型的指数exp |  支持  |
-|  [significand](#significand)  | 用于分离浮点数x的尾数部分，返回double类型 | double类型的浮点数x |  支持  |
-|  [significandf](#significandf)  | 用于分离浮点数x的尾数部分，返回double类型 | double类型的浮点数x |  支持  |
-|  [sin](#sin)  | 计算参数x的正弦值，参数应为弧度值，返回double类型 | double类型的浮点数x |  支持  |
-|  [sinf](#sinf)  | 计算参数x的正弦值，参数应为弧度值，返回float类型 | float类型的浮点数x |  支持  |
-|  [sinl](#sinl)  | 计算参数x的正弦值，参数应为弧度值，返回long double类型 | long double类型的浮点数x |  支持  |
-|  [sincos](#sincos)  | 同时计算参数x的正弦值和余弦值，并将结果存储在*sin和*cos，比单独调用sin和cos效率更高 | double类型的浮点数x<br>double*类型的浮点数sin<br>double*类型的浮点数cos | 支持  |
-|  [sincosf](#sincosf)  | 同时计算参数x的正弦值和余弦值，并将结果存储在*sin和*cos，比单独调用sin和cos效率更高 | float类型的浮点数x<br>float*类型的浮点数sin<br>float*类型的浮点数cos | 支持  |
-|  [sincosl](#sincosl)  | 同时计算参数x的正弦值和余弦值，并将结果存储在*sin和*cos，比单独调用sin和cos效率更高 | long double类型的浮点数x<br>long double*类型的浮点数sin<br>long double*类型的浮点数cos | 支持  |
-|  [sinh](#sinh)  | 计算参数x的双曲正弦值，返回double类型 | double类型的浮点数x |  支持  |
-|  [sinhf](#sinhf)  | 计算参数x的双曲正弦值，返回float类型 | float类型的浮点数x |  支持  |
-|  [sinhl](#sinhl)  | 计算参数x的双曲正弦值，返回long double类型 | long double类型的浮点数x |  支持  |
-|  [sqrt](#sqrt)  | 计算参数x的平方根，返回类型double |  double类型的浮点数x |  支持  |
-|  [sqrtf](#sqrtf)  | 计算参数x的平方根，返回类型float |  float类型的浮点数x |  支持  |
-|  [sqrtl](#sqrtl)  | 计算参数x的平方根，返回类型long double |  long double类型的浮点数x |  支持  |
-|  [tan](#tan)  | 计算参数x的正切值，参数应为弧度值，返回double类型 | double类型的浮点数x |  支持  |
-|  [tanf](#tanf)  | 计算参数x的正切值，参数应为弧度值，返回float类型 | float类型的浮点数x |  支持  |
-|  [tanl](#tanl)  | 计算参数x的正切值，参数应为弧度值，返回long double类型 | long double类型的浮点数x |  支持  |
-|  [tanh](#tanh)  | 计算参数x的双曲正切值，返回double类型 | double类型的浮点数x |  支持  |
-|  [tanhf](#tanhf)  | 计算参数x的双曲正切值，返回float类型 | float类型的浮点数x |  支持  |
-|  [tanhl](#tanhl)  | 计算参数x的双曲正切值，返回long double类型 | long double类型的浮点数x |  支持  |
-|  [tgamma](#tgamma)  | 计算参数x的伽马函数，返回double类型 | double类型的浮点数x |  支持  |
-|  [tgammaf](#tgammaf)  | 计算参数x的伽马函数，返回float类型 | float类型的浮点数x |  支持  |
-|  [tgammal](#tgammal)  | 计算参数x的伽马函数，返回long double类型 | long double类型的浮点数x |  支持  |
-|  [trunc](#trunc)  | 截取参数x的整数部分，并将整数部分以浮点形式表示 | double类型的浮点数x |  支持  |
-|  [truncf](#truncf)  | 截取参数x的整数部分，并将整数部分以浮点形式表示 | float类型的浮点数x |  支持  |
-|  [truncl](#truncl)  | 截取参数x的整数部分，并将整数部分以浮点形式表示 | long double类型的浮点数x |  支持  |
-|  [y0](#y0)  | 计算参数x的第二类0阶贝塞尔函数 | double类型的浮点数x |  支持  |
-|  [y0f](#y0f)  | 计算参数x的第二类0阶贝塞尔函数 | float类型的浮点数x |  支持  |
-|  [y1](#y1)  | 计算参数x的第二类1阶贝塞尔函数 | double类型的浮点数x |  支持  |
-|  [y1f](#y1f)  | 计算参数x的第二类1阶贝塞尔函数 | float类型的浮点数x |  支持  |
-|  [yn](#yn)  | 计算参数x的第二类n阶贝塞尔函数 | int类型阶数n<br>double类型的浮点数x |  支持  |
-|  [ynf](#ynf)  | 计算参数x的第二类n阶贝塞尔函数 | int类型阶数n<br>float类型的浮点数x |  支持  |
+|  acos  | 计算参数x的反余弦值，参数x的取值范围[-1, +1]，返回类型double | double类型的浮点数x |  支持  |
+|  acosf  | 计算参数x的反余弦值，参数x的取值范围[-1, +1]，返回类型float | float类型的浮点数x |  支持  |
+|  acosl  | 计算参数x的反余弦值，参数x的取值范围[-1, +1]，返回类型long double | long double类型的浮点数x |  支持  |
+|  acosh  | 计算参数x的反双曲余弦值，返回类型double | double类型的浮点数x |  支持  |
+|  acoshf  | 计算参数x的反双曲余弦值，返回类型float | float类型的浮点数x |  支持  |
+|  acoshl  | 计算参数x的反双曲余弦值，返回类型long double | long double类型的浮点数x |  支持  |
+|  asin  |  计算参数x的反正弦值，参数x的取值范围为[-1, +1] |  duoble类型的浮点数x  |  支持  |
+|  asinf  |  计算参数x的反正弦值，参数x的取值范围为[-1, +1] |  float类型的浮点数x  |  支持  |
+|  asinl  |  计算参数x的反正弦值，参数x的取值范围为[-1, +1] |  long double类型的浮点数x  |  支持  |
+|  asinh  |  计算参数x的反双曲正弦值，返回类型double |  double类型的浮点数x  |  支持  |
+|  asinhf  |  计算参数x的反双曲正弦值，返回类型float |  float类型的浮点数x  |  支持  |
+|  asinhl  |  计算参数x的反双曲正弦值，返回类型long double |  long double类型的浮点数x  |  支持  |
+|  atan  | 计算参数x的反正切值，返回类型double |  double类型的浮点数x  |  支持  |
+|  atanf  |  计算参数x的反正切值，返回类型float | float类型的浮点数x  |  支持  |
+|  atanl  |  计算参数x的反正切值，返回类型long double | long double类型的浮点数x  |  支持  |
+|  atan2  |  计算参数y除以x的反正切值，使用两个参数的符号确定返回值的象限 | double类型的浮点数y<br>double类型的浮点数x  |  支持  |
+|  atan2f  | 计算参数y除以x的反正切值，使用两个参数的符号确定返回值的象限 | float类型的浮点数y<br>float类型的浮点数x  |  支持  |
+|  atan2l  | 计算参数y除以x的反正切值，使用两个参数的符号确定返回值的象限 | long double类型的浮点数y<br>long double类型的浮点数x  |  支持  |
+|  atanh  |  计算参数x的反双曲正切值，返回类型double | double类型的浮点数x  |  支持  |
+|  atanhf  | 计算参数x的反双曲正切值，返回类型float | float类型的浮点数x  |  支持  |
+|  atanhl  |  计算参数x的反双曲正切值，返回类型long double | long double类型的浮点数x  |  支持  |
+|  cbrt  |  计算参数x的立方根，返回类型double | double类型的浮点数x  |  支持  |
+|  cbrtf  |  计算参数x的立方根，返回类型float | float类型的浮点数x  |  支持  |
+|  cbrtl  |  计算参数x的立方根，返回类型long double | long double类型的浮点数x  |  支持  |
+|  ceil  |  计算不小于参数x的最小整数值，返回类型double  | duoble类型的浮点数x  |  支持  |
+|  ceilf  | 计算不小于参数x的最小整数值，返回类型float  | float类型的浮点数x  |  支持  |
+|  ceill  |  计算不小于参数x的最小整数值，返回类型long double  | long duoble类型的浮点数x  |  支持  |
+|  copysign  |  生成一个值，该值具有参数x的大小和参数y的符号  | duoble类型的浮点数x<br>double类型的浮点数y  |  支持  |
+|  copysignf  |  生成一个值，该值具有参数x的大小和参数y的符号  | float类型的浮点数x<br>float类型的浮点数y  |  支持  |
+|  copysignl  |  生成一个值，该值具有参数x的大小和参数y的符号  | long duoble类型的浮点数x<br>long double类型的浮点数y  |  支持  |
+|  cos  |  计算参数x的余弦值，参数应为弧度值，返回类型double | duoble类型的浮点数x  |  支持  |
+|  cosf  | 计算参数x的余弦值，参数应为弧度值，返回类型float | float类型的浮点数x  |  支持  |
+|  cosl  | 计算参数x的余弦值，参数应为弧度值，返回类型long double | long double类型的浮点数x  |  支持  |
+|  cosh  |  计算参数x的双曲余弦值，返回类型double | double类型的浮点数x  |  支持  |
+|  coshf  | 计算参数x的双曲余弦值，返回类型float | float类型的浮点数x  |  支持  |
+|  coshl  | 计算参数x的双曲余弦值，返回类型long double | long double类型的浮点数x  |  支持  |
+|  erf  | 计算参数x的高斯误差函数的值 | double类型的浮点数x  |  支持  |
+|  erff  | 计算参数x的高斯误差函数的值 | float类型的浮点数x  |  支持  |
+|  erfl  | 计算参数x的高斯误差函数的值 | long double类型的浮点数x  |  支持  |
+|  erfc  | 计算参数x的高斯误差函数的值 | double类型的浮点数x  |  支持  |
+|  erfcf  | 计算参数x的互补误差函数的值 | float类型的浮点数x  |  支持  |
+|  erfcl  | 计算参数x的互补误差函数的值 | long double类型的浮点数x  |  支持  |
+|  exp  |  以e为基数的指数，即$e^x$的值，返回类型double  | double类型的浮点数x  |  支持  |
+|  expf  |  以e为基数的指数，即$e^x$的值，返回类型float  | float类型的浮点数x  |  支持  |
+|  expl  |  以e为基数的指数，即$e^x$的值，返回类型long double  | long double类型的浮点数x  |  支持  |
+|  exp10  | 以10为基数的指数，即$10^x$的值，返回类型double | double类型的浮点数x  |  支持  |
+|  exp10f  | 以10为基数的指数，即$10^x$的值，返回类型float | float类型的浮点数x  |  支持  |
+|  exp10l  |  以10为基数的指数，即$10^x$的值，返回类型long double | long double类型的浮点数x  |  支持  |
+|  exp2  |  以2为基数的指数函数，返回类型double  | double类型的浮点数x  |  支持  |
+|  exp2f  |  以2为基数的指数函数，返回类型float  | float类型的浮点数x  |  支持  |
+|  exp2l  |  以2为基数的指数函数，返回类型long double  | long double类型的浮点数x  |  支持  |
+|  expm1  | 计算$e^x - 1$的值。如果参数x是个小值，expm1(x)函数的值比表达式$e^x - 1$更准确 | double类型的浮点数x |  支持  |
+|  expm1f  | 计算$e^x - 1$的值。如果参数x是个小值，expm1(x)函数的值比表达式$e^x - 1$更准确 | float类型的浮点数x |  支持  |
+|  expm1l  | 计算$e^x - 1$的值。如果参数x是个小值，expm1(x)函数的值比表达式$e^x - 1$更准确 | long double类型的浮点数x |  支持  |
+|  fabs  |  计算参数x的绝对值，返回类型double  |  double类型的浮点数x  |  支持  |
+|  fabsf  |  计算参数x的绝对值，返回类型float  |  float类型的浮点数x  |  支持  |
+|  fabsl  |  计算参数x的绝对值，返回类型long double  | long double类型的浮点数x  |  支持  |
+|  fdim  |  计算参数x和参数y之间的正差值  | double类型的浮点数x<br>double类型的浮点数y |  支持  |
+|  fdimf  |  计算参数x和参数y之间的正差值  | float类型的浮点数x<br>float类型的浮点数y |  支持  |
+|  fdiml  |  计算参数x和参数y之间的正差值  | long double类型的浮点数x<br>long double类型的浮点数y |  支持  |
+|  finite  |  如果参数x既不是无限值也不是NaN，则返回一个非零值，否则返回0  | double类型的浮点数x |  支持  |
+|  finitef  |  如果参数x既不是无限值也不是NaN，则返回一个非零值，否则返回0  | float类型的浮点数x|  支持  |
+|  floor  |  计算不大于参数x到最大整数值，返回类型double  | double类型的浮点数x  |  支持  |
+|  floorf  |  计算不大于参数x到最大整数值，返回类型float  | float类型的浮点数x  |  支持  |
+|  floorl  |  计算不大于参数x到最大整数值，返回类型long double  | long double类型的浮点数x  |  支持  |
+|  fma  | 计算表达式$(x * y) + z$的值，返回double类型 | double类型的浮点数x<br>double类型的浮点数y<br>double类型的浮点数z  |  支持  |
+|  fmaf  | 计算表达式$(x * y) + z$的值，返回float类型 | float类型的浮点数x<br>float类型的浮点数y<br>float类型的浮点数z  |  支持  |
+|  fmal  | 计算表达式$(x * y) + z$的值，返回long double类型 | long double类型的浮点数x<br>long double类型的浮点数y<br>long double类型的浮点数z |  支持  |
+|  fmax  | 确定其参数的最大数值。如果一个参数是非数值(NaN)，另一个参数是数值，fmax函数将选择数值 | double类型的浮点数x<br>double类型的浮点数y |  支持  |
+|  fmaxf  | 确定其参数的最大数值。如果一个参数是非数值(NaN)，另一个参数是数值，fmax函数将选择数值 | float类型的浮点数x<br>float类型的浮点数y |  支持  |
+|  fmaxl  | 确定其参数的最大数值。如果一个参数是非数值(NaN)，另一个参数是数值，fmax函数将选择数值 | long double类型的浮点数x<br>long double类型的浮点数y |  支持  |
+|  fmin  | 返回其参数的最小数值。非数值NaN参数视为缺失数据。如果一个参数是非数值，另一个参数是数值，fmin函数将选择数值 | double类型的浮点数x<br>double类型的浮点数y |  支持  |
+|  fminf  | 返回其参数的最小数值。非数值NaN参数视为缺失数据。如果一个参数是非数值，另一个参数是数值，fmin函数将选择数值 | float类型的浮点数x<br>float类型的浮点数y |  支持  |
+|  fminl  | 返回其参数的最小数值。非数值NaN参数视为缺失数据。如果一个参数是非数值，另一个参数是数值，fmin函数将选择数值 | long double类型的浮点数x<br>long double类型的浮点数y |  支持  |
+|  fmod  |  计算表达式x/y的浮点余数，返回double类型 |  double类型的浮点数x<br>double类型的浮点数y |  支持  |
+|  fmodf  | 计算表达式x/y的浮点余数，返回float类型 |  float类型的浮点数x<br>float类型的浮点数y |  支持  |
+|  fmodl  | 计算表达式x/y的浮点余数，返回long double类型 | long double类型的浮点数x<br>long double类型的浮点数y |  支持  |
+|  frexp  | 将浮点数分解为规格化小数和2的整数幂，并将整数存入参数exp指向的对象中 | double类型的浮点数x<br>int *类型的浮点数y |  支持  |
+|  frexpf  | 将浮点数分解为规格化小数和2的整数幂，并将整数存入参数exp指向的对象中 | float类型的浮点数x<br>int *类型的浮点数y |  支持  |
+|  frexpl  | 将浮点数分解为规格化小数和2的整数幂，并将整数存入参数exp指向的对象中 | long double类型的浮点数x<br>int *类型的浮点数y |  支持  |
+|  hypot  | 计算表达式$(x^2 + y^2)^{1/2}$的值 | double类型的浮点数x<br>double类型的浮点数y |  支持  |
+|  hypotf  | 计算表达式$(x^2 + y^2)^{1/2}$的值 | float类型的浮点数x<br>float类型的浮点数y |  支持  |
+|  hypotl  | 计算表达式$(x^2 + y^2)^{1/2}$的值 | long double类型的浮点数x<br>long double类型的浮点数y |  支持  |
+|  ilogb  |  以FLT_RADIX作为对数的底数，返回double类型x的对数的整数部分  |  double类型的浮点数x  |  支持  |
+|  ilogbf  |  以FLT_RADIX作为对数的底数，返回float类型x的对数的整数部分   |  float类型的浮点数x  |  支持  |
+|  ilogbl  |  以FLT_RADIX作为对数的底数，返回long double类型x的对数的整数部分   |  long double类型的浮点数x  |  支持  |
+|  j0  | 计算参数x的第一类0阶贝塞尔函数 | double类型浮点数x |  支持  |
+|  j0f  | 计算参数x的第一类0阶贝塞尔函数 | float类型浮点数x |  支持  |
+|  j1  | 计算参数x的第一类1阶贝塞尔函数 | double类型浮点数x |  支持  |
+|  j1f  | 计算参数x的第一类1阶贝塞尔函数 | float类型浮点数x |  支持  |
+|  jn  | 计算参数x的第一类n阶贝塞尔函数 | int类型阶数<br>double类型浮点数x |  支持  |
+|  jnf  | 计算参数x的第一类n阶贝塞尔函数 | int类型阶数<br>float类型浮点数x |  支持  |
+|  ldexp  | 计算参数x与2的exp次幂的乘积，即返回$x * 2^{exp}$的double类型值。 | double类型的浮点数x<br>int类型的指数exp |  支持  |
+|  ldexpf  | 计算参数x与2的exp次幂的乘积，即返回$x * 2^{exp}$的float类型值。 | float类型的浮点数x<br>int类型的指数exp |  支持  |
+|  ldexpl  | 计算参数x与2的exp次幂的乘积，即返回$x * 2^{exp}$的long double类型值。 | long double类型的浮点数x<br>int类型的指数exp |  支持  |
+|  lgamma  |  计算参数x伽玛绝对值的自然对数，返回double类型  |  double类型的浮点数x  |  支持  |
+|  lgammaf  |  计算参数x伽玛绝对值的自然对数，返回float类型  |  float类型的浮点数x  |  支持  |
+|  lgammal  |  计算参数x伽玛绝对值的自然对数，返回long double类型  | long double类型的浮点数x  |  支持  |
+|  lgamma_r  |  计算参数x伽玛绝对值的自然对数，与lgamma不同在于是线程安全的  | double类型的浮点数x<br>int *类型符号参数  |  支持  |
+|  lgamma_r  |  计算参数x伽玛绝对值的自然对数，与lgamma不同在于是线程安全的  | float类型的浮点数x<br>int *类型符号参数 |  支持  |
+|  llrint  | 根据当前舍入模式，将参数舍入为long long int类型的最接近整数值  | double类型的浮点数x   |  支持  |
+|  llrintf  | 根据当前舍入模式，将参数舍入为long long int类型的最接近整数值  | float类型的浮点数x   |  支持  |
+|  llrintl  | 根据当前舍入模式，将参数舍入为long long int类型的最接近整数值  | long double类型的浮点数x   |  支持  |
+|  llround  |  将double类型x舍入为浮点形式表示的long long int型最近整数值。如果x位于两个整数中心，将向远离0的方向舍入。 | double类型的浮点数x   |  支持  |
+|  llroundf  |  将float类型x舍入为浮点形式表示的long long int型最近整数值。如果x位于两个整数中心，将向远离0的方向舍入。 | float类型的浮点数x   |  支持  |
+|  llroundl  |  将long double类型x舍入为浮点形式表示的long long int型最近整数值。如果x位于两个整数中心，将向远离0的方向舍入。 | long double类型的浮点数x   |  支持  |
+|  log  |  double类型x的自然对数函数  |  double类型的浮点数x  |  支持  |
+|  logf  |  float类型x的自然对数函数  |  float类型的浮点数x  |  支持  |
+|  logl  |  long double类型x的自然对数函数  |  long double类型的浮点数x  |  支持  |
+|  log10  | double类型x以10为底数的对数函数 |  double类型的浮点数x  |  支持  |
+|  log10f  | float类型x以10为底数的对数函数 |  float类型的浮点数x  |  支持  |
+|  log10l  | long double类型x以10为底数的对数函数 |  long double类型的浮点数x  |  支持  |
+|  log1p  | 以e为底数的对数函数，计算$log_e(1 + x)$的值。如果参数x是个小值，表达式log1p(x)比表达式log(1 + x)更准确 | double类型的浮点数x  |  支持  |
+|  log1pf  | 以e为底数的对数函数，计算$log_e(1 + x)$的值。如果参数x是个小值，表达式log1p(x)比表达式log(1 + x)更准确 | float类型的浮点数x  |  支持  |
+|  log1pl  | 以e为底数的对数函数，计算$log_e(1 + x)$的值。如果参数x是个小值，表达式log1p(x)比表达式log(1 + x)更准确 | long double类型的浮点数x  |  支持  |
+|  log2  |  double类型x以2为底数的对数函数 |  double类型的浮点数x  |  支持  |
+|  log2f  |  float类型x以2为底数的对数函数 |  flaot类型的浮点数x  |  支持  |
+|  log2l  |  long double类型x以2为底数的对数函数 |  long double类型的浮点数x  |  支持  |
+|  logb  |  double类型x以FLT_RADIX为的底数到对数函数  | double类型的浮点数x   |  支持  |
+|  logbf  |  float类型x以FLT_RADIX为的底数到对数函数  | float类型的浮点数x   |  支持  |
+|  logbl  |  double类型x以FLT_RADIX为的底数到对数函数  | double类型的浮点数x   |  支持  |
+|  lrint  |  根据当前舍入模式，将参数舍入为long int类型的最接近整数值 | double类型的浮点数x   |  支持  |
+|  lrintf  |  根据当前舍入模式，将参数舍入为long int类型的最接近整数值 | float类型的浮点数x   |  支持  |
+|  lrintl  |  根据当前舍入模式，将参数舍入为long int类型的最接近整数值 | long double类型的浮点数x   |  支持  |
+|  lround  |  将double类型x舍入为浮点形式表示的long int型最近整数值。如果x位于两个整数中心，将向远离0的方向舍入。 | double类型的浮点数x   |  支持  |
+|  lroundf  |  将float类型x舍入为浮点形式表示的long int型最近整数值。如果x位于两个整数中心，将向远离0的方向舍入。 | float类型的浮点数x   |  支持  |
+|  lroundl  |  将long double类型x舍入为浮点形式表示的long int型最近整数值。如果x位于两个整数中心，将向远离0的方向舍入。 | long double类型的浮点数x   |  支持  |
+|  modf | 将double类型的参数value分成整数部分和小数部分，两部分与参数value具有相同的类型和符号。整数部分以浮点形式存入参数iptr指向的对象中 | double类型的浮点数value<br>double *类型的指数iptr |  支持  |
+|  modff  | 将float类型的参数value分成整数部分和小数部分，两部分与参数value具有相同的类型和符号。整数部分以浮点形式存入参数iptr指向的对象中 | float类型的浮点数value<br>float *类型的指数iptr |  支持  |
+|  modfl  | 将long double类型的参数value分成整数部分和小数部分，两部分与参数value具有相同的类型和符号。整数部分以浮点形式存入参数iptr指向的对象中 | long double类型的浮点数value<br>long double *类型的指数iptr |  支持  |
+|  nan  | 返回一个double类型的非数值NaN，内容由参数tagp确定 | const char*类型tagp |  支持  |
+|  nanf  | 返回一个float类型的非数值NaN，内容由参数tagp确定 | const char*类型tagp |  支持  |
+|  nanl  | 返回一个long double类型的非数值NaN，内容由参数tagp确定 | const char*类型tagp |  支持  |
+|  nearbyint  | 根据当前舍入模式，将double型参数x舍入为浮点格式的double型整数值 | double类型x |  支持  |
+|  nearbyintf  | 根据当前舍入模式，将float型参数x舍入为浮点格式的float型整数值 | float类型x |  支持  |
+|  nearbyintl  | 根据当前舍入模式，将long double型参数x舍入为浮点格式的double型整数值 | long double类型x |  支持  |
+|  nextafter  | 返回double类型参数x沿参数y方向的下一个可表示值 | double类型x<br>double类型y |  支持  |
+|  nextafterf  | 返回double类型参数x沿参数y方向的下一个可表示值 | float类型x<br>flaot类型y |  支持  |
+|  nextafterl  | 返回double类型参数x沿参数y方向的下一个可表示值 | long double类型x<br>long double类型y |  支持  |
+|  nexttoward  | 返回double类型参数x沿参数y方向的下一个可表示值，等价于nextafter，区别在于参数y为long double | double类型浮点数x<br>long double类型浮点数y |  支持  |
+|  nexttowardf  | 返回double类型参数x沿参数y方向的下一个可表示值，等价于nextafter，区别在于参数y为long double | float类型浮点数x<br>long double类型浮点数y |  支持  |
+|  nexttowardl  | 返回double类型参数x沿参数y方向的下一个可表示值，等价于nextafter，区别在于参数y为long double | long double类型浮点数x<br>long double类型浮点数y |  支持  |
+|  pow  | 计算表达式$x^y$的值 | double类型浮点数x<br>double类型浮点数y |  支持  |
+|  powf  | 计算表达式$x^y$的值 | float类型浮点数x<br>float类型浮点数y |  支持  |
+|  powl  | 计算表达式$x^y$的值 | long double类型浮点数x<br>long double类型浮点数y |  支持  |
+|  pow10  | 计算表达式$10^x$的值 | double类型浮点数x |  支持  |
+|  pow10f  | 计算表达式$10^x$的值 | float类型浮点数x|  支持  |
+|  pow10l  | 计算表达式$10^x$的值 | long double类型浮点数x |  支持  |
+|  remainder  | 计算参数x除以y的余数，等同于drem | double类型浮点数x<br>double类型浮点数y |  支持  |
+|  remainderf  | 计算参数x除以y的余数，等同于dremf | float类型浮点数x<br>float类型浮点数y |  支持  |
+|  remainderl  | 计算参数x除以y的余数 | long double类型浮点数x<br>long double类型浮点数y |  支持  |
+|  remquo  | 计算参数x和参数y的浮点余数，并将商保存在传递的参数指针quo中 | double类型浮点数x<br>double类型浮点数y<br>int *类型商que |  支持  |
+|  remquof  | 计算参数x和参数y的浮点余数，并将商保存在传递的参数指针quo中 | float类型浮点数x<br>float类型浮点数y<br>int *类型商que |  支持  |
+|  remquol  | 计算参数x和参数y的浮点余数，并将商保存在传递的参数指针quo中 | long double类型浮点数x<br>long double类型浮点数y<br>int *类型商que |  支持  |
+|  rint  | 根据当前舍入模式，将参数x舍入为浮点个数的整数值 | double类型的浮点数x |  支持  |
+|  rintf  | 根据当前舍入模式，将参数x舍入为浮点个数的整数值 | float类型的浮点数x |  支持  |
+|  rintl  | 根据当前舍入模式，将参数x舍入为浮点个数的整数值 | long double类型的浮点数x |  支持  |
+|  round  |  将double类型x舍入为浮点形式表示的double型最近整数值。如果x位于两个整数中心，将向远离0的方向舍入。 | double类型的浮点数x   |  支持  |
+|  roundf  |  将float类型x舍入为浮点形式表示的float型最近整数值。如果x位于两个整数中心，将向远离0的方向舍入。 | float类型的浮点数x   |  支持  |
+|  roundl  |  将long double类型x舍入为浮点形式表示的long double型最近整数值。如果x位于两个整数中心，将向远离0的方向舍入。 | long double类型的浮点数x   |  支持  |
+|  scalb  |  计算$x * FLT\_RADIX^{exp}$的double类型值 | double类型的浮点数x<br>double类型的指数exp  |  支持  |
+|  scalbf  | 计算$x * FLT\_RADIX^{exp}$的float类型值 | float类型的浮点数x<br>float类型的指数exp  |  支持  |
+|  scalbln  | 计算$x * FLT\_RADIX^{exp}$的double类型值 | double类型的浮点数x<br>long类型的指数exp |  支持  |
+|  scalblnf  | 计算$x * FLT\_RADIX^{exp}$的float类型值 | float类型的浮点数x<br>long类型的指数exp |  支持  |
+|  scalblnl  | 计算$x * FLT\_RADIX^{exp}$的long double类型值 | long double类型的浮点数x<br>long类型的指数exp |  支持  |
+|  scalbn  | 计算$x * FLT\_RADIX^{exp}$的double类型值 | double类型的浮点数x<br>int类型的指数exp |  支持  |
+|  scalbnf  | 计算$x * FLT\_RADIX^{exp}$的float类型值 | float类型的浮点数x<br>int类型的指数exp |  支持  |
+|  scalbnl  | 计算$x * FLT\_RADIX^{exp}$的long double类型值 | long double类型的浮点数x<br>int类型的指数exp |  支持  |
+|  significand  | 用于分离浮点数x的尾数部分，返回double类型 | double类型的浮点数x |  支持  |
+|  significandf  | 用于分离浮点数x的尾数部分，返回double类型 | double类型的浮点数x |  支持  |
+|  sin  | 计算参数x的正弦值，参数应为弧度值，返回double类型 | double类型的浮点数x |  支持  |
+|  sinf  | 计算参数x的正弦值，参数应为弧度值，返回float类型 | float类型的浮点数x |  支持  |
+|  sinl  | 计算参数x的正弦值，参数应为弧度值，返回long double类型 | long double类型的浮点数x |  支持  |
+|  sincos  | 同时计算参数x的正弦值和余弦值，并将结果存储在*sin和*cos，比单独调用sin和cos效率更高 | double类型的浮点数x<br>double*类型的浮点数sin<br>double*类型的浮点数cos | 支持  |
+|  sincosf  | 同时计算参数x的正弦值和余弦值，并将结果存储在*sin和*cos，比单独调用sin和cos效率更高 | float类型的浮点数x<br>float*类型的浮点数sin<br>float*类型的浮点数cos | 支持  |
+|  sincosl  | 同时计算参数x的正弦值和余弦值，并将结果存储在*sin和*cos，比单独调用sin和cos效率更高 | long double类型的浮点数x<br>long double*类型的浮点数sin<br>long double*类型的浮点数cos | 支持  |
+|  sinh  | 计算参数x的双曲正弦值，返回double类型 | double类型的浮点数x |  支持  |
+|  sinhf  | 计算参数x的双曲正弦值，返回float类型 | float类型的浮点数x |  支持  |
+|  sinhl  | 计算参数x的双曲正弦值，返回long double类型 | long double类型的浮点数x |  支持  |
+|  sqrt  | 计算参数x的平方根，返回类型double |  double类型的浮点数x |  支持  |
+|  sqrtf  | 计算参数x的平方根，返回类型float |  float类型的浮点数x |  支持  |
+|  sqrtl  | 计算参数x的平方根，返回类型long double |  long double类型的浮点数x |  支持  |
+|  tan  | 计算参数x的正切值，参数应为弧度值，返回double类型 | double类型的浮点数x |  支持  |
+|  tanf  | 计算参数x的正切值，参数应为弧度值，返回float类型 | float类型的浮点数x |  支持  |
+|  tanl  | 计算参数x的正切值，参数应为弧度值，返回long double类型 | long double类型的浮点数x |  支持  |
+|  tanh  | 计算参数x的双曲正切值，返回double类型 | double类型的浮点数x |  支持  |
+|  tanhf  | 计算参数x的双曲正切值，返回float类型 | float类型的浮点数x |  支持  |
+|  tanhl  | 计算参数x的双曲正切值，返回long double类型 | long double类型的浮点数x |  支持  |
+|  tgamma  | 计算参数x的伽马函数，返回double类型 | double类型的浮点数x |  支持  |
+|  tgammaf  | 计算参数x的伽马函数，返回float类型 | float类型的浮点数x |  支持  |
+|  tgammal  | 计算参数x的伽马函数，返回long double类型 | long double类型的浮点数x |  支持  |
+|  trunc  | 截取参数x的整数部分，并将整数部分以浮点形式表示 | double类型的浮点数x |  支持  |
+|  truncf  | 截取参数x的整数部分，并将整数部分以浮点形式表示 | float类型的浮点数x |  支持  |
+|  truncl  | 截取参数x的整数部分，并将整数部分以浮点形式表示 | long double类型的浮点数x |  支持  |
+|  y0  | 计算参数x的第二类0阶贝塞尔函数 | double类型的浮点数x |  支持  |
+|  y0f  | 计算参数x的第二类0阶贝塞尔函数 | float类型的浮点数x |  支持  |
+|  y1  | 计算参数x的第二类1阶贝塞尔函数 | double类型的浮点数x |  支持  |
+|  y1f  | 计算参数x的第二类1阶贝塞尔函数 | float类型的浮点数x |  支持  |
+|  yn  | 计算参数x的第二类n阶贝塞尔函数 | int类型阶数n<br>double类型的浮点数x |  支持  |
+|  ynf  | 计算参数x的第二类n阶贝塞尔函数 | int类型阶数n<br>float类型的浮点数x |  支持  |
 
 ## 设备驱动
 
