@@ -21,9 +21,16 @@
  *        bit 63-40 39-32   31  30 29~25  24 23-16  15-8   7~0
  *             res0  aff3  res1  u  res0  mt  aff2  aff1  aff0
  */
-.macro OsAsmGetCoreId, xArg
+.macro OsAsmGetCoreId, xArg, xTmp=x16, xTmp2=x17
     mrs \xArg, mpidr_el1
-#if (OS_MAX_CORE_NUM > 4)
+#if (OS_CORE_PER_CLUSTER > 1)
+    /* 多簇线性核号: 核号 = Aff0 + Aff1 × OS_CORE_PER_CLUSTER, 与C侧
+     * OS_CORE_MPID_CPUID 一致; x16/x17(IP0/IP1)作临时寄存器 */
+    ubfx \xTmp, \xArg, #8, #8
+    and  \xArg, \xArg, #0xff
+    mov  \xTmp2, #OS_CORE_PER_CLUSTER
+    madd \xArg, \xTmp, \xTmp2, \xArg
+#elif (OS_MAX_CORE_NUM > 4)
     orr \xArg, \xArg, \xArg, lsr #0xe
     orr \xArg, \xArg, \xArg, lsr #0x8
     and \xArg, \xArg, #0xf /* 截取核号部分 */

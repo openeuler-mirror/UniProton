@@ -35,7 +35,14 @@ extern "C" {
 #define DAIF_FIQ_BIT      (1U << 0)
 
 #define INT_MASK          (1U << 7)
-#if (OS_MAX_CORE_NUM <= 4)
+#if (OS_CORE_PER_CLUSTER > 1)
+/* 功能开关(defconfig: OS_CORE_PER_CLUSTER=N, N>1): 多簇MPIDR拓扑的线性核号编址,
+ * 核号 = Aff0 + Aff1 × N (N=每簇核数)。仅显式配置的平台生效, 未配置保持原有映射。
+ * 注: SMP场景启用本开关时, 汇编侧OsAsmGetCoreId(os_asm_cpu_armv8_external.h)
+ * 的同名守卫分支会同步生效, 两侧公式一致 */
+#define OS_CORE_ID_MASK          0xFFU
+#define OS_CORE_MPID_CPUID(mpid) (((mpid) & OS_CORE_ID_MASK) + ((((mpid) >> 8) & OS_CORE_ID_MASK) * OS_CORE_PER_CLUSTER))
+#elif (OS_MAX_CORE_NUM <= 4)
 #define OS_CORE_ID_MASK          0xFFU
 #define OS_CORE_MPID_CPUID(mpid) (((mpid) | ((mpid) >> 8)) & OS_CORE_ID_MASK)
 #else

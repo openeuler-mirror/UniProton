@@ -39,7 +39,26 @@ config OS_THIS_CORE
 	bool "CoreID used when SMP is disabled"
 	depends on !(OS_OPTION_SMP)
     default 3
-	
+
+config OS_OPTION_RUNTIME_COREID
+	bool "Get core id from hardware at runtime when SMP is disabled"
+	depends on !(OS_OPTION_SMP)
+	default n
+	help
+	  Enable when the image may boot on any one of the physical cores
+	  (e.g. cores assigned by a host OS at run time). THIS_CORE() then
+	  reads the core id from hardware (MPIDR) instead of the build-time
+	  constant OS_THIS_CORE, and per-core arrays are sized OS_MAX_CORE_NUM.
+
+config OS_CORE_PER_CLUSTER
+	int "Cores per cluster for linear MPIDR core-id mapping (0 keeps legacy mapping)"
+	default 0
+	help
+	  When set to N (> 1), core id = MPIDR.Aff0 + MPIDR.Aff1 * N.
+	  Leave 0 to keep the legacy MPIDR-to-coreid mapping. The assembly
+	  macro OsAsmGetCoreId honours the same symbol, so C and assembly
+	  stay consistent (including OS_OPTION_SMP builds).
+
 endmenu
 
 endmenu
